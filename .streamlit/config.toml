@@ -1,0 +1,7 @@
+[server]
+# 將上傳檔案上限調整為 50MB (可依需求調整，預設為 200MB，但在雲端有時設明確一點比較穩定)
+maxUploadSize = 50
+
+[browser]
+# 允許更穩定的瀏覽器 websocket 連線
+gatherUsageStats = false
